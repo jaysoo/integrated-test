@@ -19,7 +19,8 @@
       "@nx-test-workspace/models": ["libs/models/src/index.ts"],
       "@nx-test-workspace/helpers": ["libs/helpers/src/index.ts"],
       "@nx-test-workspace/validators": ["libs/validators/src/index.ts"],
-      "@nx-test-workspace/shared": ["libs/shared/src/index.ts"]
+      "@nx-test-workspace/shared": ["libs/shared/src/index.ts"],
+      "@nx-test-workspace/design-system/ui": ["libs/design-system/ui/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]
