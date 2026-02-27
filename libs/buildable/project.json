@@ -1,0 +1,19 @@
+{
+  "name": "buildable",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/buildable/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/buildable",
+        "main": "libs/buildable/src/index.ts",
+        "tsConfig": "libs/buildable/tsconfig.lib.json",
+        "assets": ["libs/buildable/*.md"]
+      }
+    }
+  }
+}
