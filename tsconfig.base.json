@@ -23,7 +23,19 @@
       "@nx-test-workspace/design-system/ui": [
         "libs/design-system/ui/src/index.ts"
       ],
-      "@nx-test-workspace/buildable": ["libs/buildable/src/index.ts"]
+      "@nx-test-workspace/buildable": ["libs/buildable/src/index.ts"],
+      "@nx-test-workspace/design-system/foo": [
+        "libs/design-system/foo/src/index.ts"
+      ],
+      "@nx-test-workspace/design-system/bar": [
+        "libs/design-system/bar/src/index.ts"
+      ],
+      "@nx-test-workspace/design-system/faz": [
+        "libs/design-system/faz/src/index.ts"
+      ],
+      "@nx-test-workspace/design-system/baz": [
+        "libs/design-system/baz/src/index.ts"
+      ]
     }
   },
   "exclude": ["node_modules", "tmp"]
