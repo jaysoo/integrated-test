@@ -1,0 +1,10 @@
+{
+  "name": "demo2-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/demo2-e2e/src",
+  "implicitDependencies": ["demo2"],
+  "tags": [],
+  "// targets": "to see all targets run: nx show project demo2-e2e --web",
+  "targets": {}
+}
